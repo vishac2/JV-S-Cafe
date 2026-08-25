@@ -1,0 +1,267 @@
+
+
+
+
+
+/*register css*/
+
+* {
+  margin: 0px;
+  padding: 0px;
+}
+body {
+  font-size: 120%;
+  background: #424040;
+}
+
+.head {
+  width: 30%;
+  margin: 50px auto 0px;
+  color: rgb(11, 11, 11);
+  background: #fb6602;
+  text-align: center;
+  border: 1px solid #742020;
+  border-bottom: none;
+  border-radius: 10px 10px 0px 0px;
+  padding: 20px;
+}
+.org-bg {
+  width: 30%;
+  margin: 0px auto;
+  padding: 20px;
+  border: 1px solid #141313;
+  background: rgb(250, 249, 248);
+  border-radius: 0px 0px 10px 10px;
+}
+.input-group {
+  margin: 10px 0px 10px 0px;
+}
+.input-group label {
+  display: block;
+  text-align: left;
+  margin: 3px;
+}
+.input-group input {
+  height: 30px;
+  width: 93%;
+  padding: 5px 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  border: 1px solid rgb(21, 21, 21);
+}
+.btn {
+  padding: 10px;
+  font-size: 15px;
+  color: rgb(9, 9, 9);
+  border: none;
+  border-radius: 5px;
+}
+
+.org-btn {
+  padding: 10px;
+  background-color:#FFA733;
+  font-size: 15px;
+  color: #000;
+  border: none;
+  border-radius: 5px;
+}
+.error {
+  width: 92%; 
+  margin: 0px auto; 
+  padding: 10px; 
+  border: 1px solid #10100f; 
+  color: #111111; 
+  background: #080808; 
+  border-radius: 5px; 
+  text-align: left;
+}
+.success {
+  color: #030303; 
+  background: #0c0c0b; 
+  border: 1px solid #0b0b0bf8;
+  margin-bottom: 20px;
+}
+
+
+
+
+
+/*header*/
+
+*{
+  text-decoration: none;
+  
+}
+.header {
+background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(images/p2.jpg);
+height: 100vh;
+  width: 100%;
+background-size: cover;
+background-position: center;
+}
+
+.navbar{
+  background: rgb(20, 20, 20); 
+   font-family: calibri;
+    padding-right: 15px;
+    padding-left: 15px;
+}
+.navdiv{
+  display: flex;
+   align-items: center; 
+   justify-content: space-between;
+}
+.logo a{
+  font-size: 35px; 
+  font-weight: 600; 
+  color: white;
+}
+li{
+  list-style: none;
+   display: inline-block;
+}
+li a{
+  color: white; 
+  font-size: 18px;
+   font-weight: bold; 
+   margin-right: 25px;
+}
+button{
+  background-color: orange;
+   margin-left: 10px;
+    border-radius: 10px; 
+    padding: 10px;
+}
+button a{
+  color: white; 
+  font-weight: bold; 
+  font-size: 15px;
+}
+
+
+
+
+
+
+/* Styles for about.php */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: rgb(8, 8, 8);
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+}
+
+header h1 {
+  margin: 0;
+}
+
+main {
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+h2 {
+  color: #333;
+}
+
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 10px 0;
+}
+
+.myorders{
+	background-color:#FFF;
+}
+
+.myorders tr{
+	background-color:#CCC;
+}
+
+.myorders tr.org{
+	background-color:#FFA733;
+}
+
+.myorders tr td{
+	padding:20px;
+}
+
+.myorders tr th{
+	padding:20px;
+}
+
+.center {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+
+/* Styles for contact us.php */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.contact-us {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-us h2 {
+  color: #333;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.contact-us p {
+  color: #666;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.contact-us .contact-info {
+  margin-top: 20px;
+}
+
+.contact-us .contact-info p {
+  margin-bottom: 8px;
+}
+
+.contact-us .contact-info p strong {
+  color: #333;
+}
+
+.contact-us .contact-info p a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.contact-us .contact-info p a:hover {
+  text-decoration: underline;
+}
+
+
+
